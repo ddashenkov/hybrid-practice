@@ -1,0 +1,56 @@
+{
+ "problem": "A4",
+ "pipeline": "hybrid",
+ "run": 2,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-12-06T19:06:34",
+ "answer": {
+  "status": "none",
+  "solution": {},
+  "objective": null
+ },
+ "trace": {
+  "attempts": [
+   {
+    "ir": {
+     "variables": {
+      "Anya": [
+       0,
+       1
+      ],
+      "Borys": [
+       0,
+       1
+      ],
+      "Vika": [
+       0,
+       1
+      ]
+     },
+     "all_different": [
+      [
+       "Anya",
+       "Borys",
+       "Vika"
+      ]
+     ],
+     "constraints": [
+      "Anya == (Borys == 0)",
+      "Borys == (Anya == Vika)",
+      "Vika == (Borys == 1)"
+     ]
+    },
+    "errors": []
+   }
+  ],
+  "solver": {
+   "status": "none",
+   "n_solutions": 0,
+   "objective": null,
+   "first_solution": null
+  }
+ },
+ "error": null,
+ "seconds": 9.7,
+ "llm_calls": 1
+}
