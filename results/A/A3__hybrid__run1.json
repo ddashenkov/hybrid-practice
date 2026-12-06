@@ -1,0 +1,166 @@
+{
+ "problem": "A3",
+ "pipeline": "hybrid",
+ "run": 1,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-12-06T18:25:28",
+ "answer": {
+  "status": "none",
+  "solution": {},
+  "objective": null
+ },
+ "trace": {
+  "attempts": [
+   {
+    "ir": {
+     "variables": {
+      "1": [
+       1,
+       4
+      ],
+      "2": [
+       1,
+       4
+      ],
+      "3": [
+       1,
+       4
+      ],
+      "4": [
+       1,
+       4
+      ],
+      "Liana": [
+       1,
+       4
+      ],
+      "Marko": [
+       1,
+       4
+      ],
+      "Nadiia": [
+       1,
+       4
+      ],
+      "Orest": [
+       1,
+       4
+      ],
+      "English": [
+       1,
+       4
+      ],
+      "Polish": [
+       1,
+       4
+      ],
+      "Ukrainian": [
+       1,
+       4
+      ],
+      "German": [
+       1,
+       4
+      ],
+      "Testing": [
+       1,
+       4
+      ],
+      "Security": [
+       1,
+       4
+      ],
+      "Databases": [
+       1,
+       4
+      ],
+      "UX": [
+       1,
+       4
+      ],
+      "Demo": [
+       1,
+       4
+      ],
+      "Lecture": [
+       1,
+       4
+      ],
+      "Workshop": [
+       1,
+       4
+      ],
+      "Panel": [
+       1,
+       4
+      ]
+     },
+     "all_different": [
+      [
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      [
+       "Liana",
+       "Marko",
+       "Nadiia",
+       "Orest"
+      ],
+      [
+       "English",
+       "Polish",
+       "Ukrainian",
+       "German"
+      ],
+      [
+       "Testing",
+       "Security",
+       "Databases",
+       "UX"
+      ],
+      [
+       "Demo",
+       "Lecture",
+       "Workshop",
+       "Panel"
+      ]
+     ],
+     "constraints": [
+      "1 < Liana",
+      "Testing < Marko",
+      "2 == UX",
+      "2 == Lecture",
+      "3 < Nadiia",
+      "Liana == 1 and Marko == 2",
+      "4 == Ukrainian",
+      "4 == Databases",
+      "Polish == 1 and Polish != 2 and Polish != 3 and Polish != 4",
+      "Polish == 2 and Polish != 1 and Polish != 3 and Polish != 4",
+      "Polish == 3 and Polish != 1 and Polish != 2 and Polish != 4",
+      "Polish == 4 and Polish != 1 and Polish != 2 and Polish != 3",
+      "Polish == 1 and Polish != 2 and Polish != 3 and Polish != 4",
+      "Polish == 2 and Polish != 1 and Polish != 3 and Polish != 4",
+      "Polish == 3 and Polish != 1 and Polish != 2 and Polish != 4",
+      "Polish == 4 and Polish != 1 and Polish != 2 and Polish != 3",
+      "Polish == 1 and Polish != 2 and Polish != 3 and Polish != 4",
+      "Polish == 2 and Polish != 1 and Polish != 3 and Polish != 4",
+      "Polish == 3 and Polish != 1 and Polish != 2 and Polish != 4",
+      "Polish == 4 and Polish != 1 and Polish != 2 and Polish != 3"
+     ]
+    },
+    "errors": []
+   }
+  ],
+  "solver": {
+   "status": "none",
+   "n_solutions": 0,
+   "objective": null,
+   "first_solution": null
+  }
+ },
+ "error": null,
+ "seconds": 65.4,
+ "llm_calls": 1
+}
